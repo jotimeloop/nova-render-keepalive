@@ -52,7 +52,7 @@ def ping_server():
 print("NOVA KEEP-ALIVE STARTED", flush=True)
 
 # Run for 5 hours 45 minutes per GitHub job
-end_time = time.monotonic() + (5 * 3600 + 45 * 60)
+end_time = time.monotonic() + (4 * 3600 + 55 * 60)
 
 while time.monotonic() < end_time:
     ping_server()
